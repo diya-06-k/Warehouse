@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.venv-*/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node and frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+dist/
+coverage/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE and operating system
+.DS_Store
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Ignore all Python virtual environments
+.venv/
+.venv-*/
+venv/
+env/
+
+# Ignore Node dependencies
+node_modules/
+**/node_modules/
+
+# Ignore generated build files
+dist/
+coverage/
+
+# Ignore local secrets
+.env
+.env.*
+!.env.example
